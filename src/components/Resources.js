@@ -1,5 +1,5 @@
 import React from 'react';
-import { BOOKS, ARTICLES, COURSES, LEARNING_THEORIES, K_BEAUTY_BRANDS, JOB_SEARCH_KEYWORDS } from '../data/plannerData';
+import { BOOKS, ARTICLES, COURSES, LEARNING_THEORIES, K_BEAUTY_BRANDS, JOB_SEARCH_KEYWORDS, INDIA_BEAUTY_BRANDS, INDIA_SPORTS_BRANDS, GLOBAL_MOTORSPORTS_BRANDS, GLOBAL_SAAS_CREATIVE_BRANDS } from '../data/plannerData';
 
 const Resources = () => {
   const copyText = (text, label) => {
@@ -97,11 +97,17 @@ const Resources = () => {
         <h3>💼 Job Board Links</h3>
         <div className="link-grid">
           {[
-            { name: 'LinkedIn Jobs', url: 'https://linkedin.com/jobs', desc: 'Global + Korea' },
-            { name: 'Wanted', url: 'https://www.wanted.co.kr', desc: 'Korea tech/startup jobs' },
-            { name: 'KOWORK', url: 'https://kowork.ai', desc: 'K-beauty listings (sample)' },
-            { name: 'Wellfound', url: 'https://wellfound.com', desc: 'Startup jobs globally' },
-            { name: 'Glassdoor', url: 'https://glassdoor.com', desc: 'Company reviews + jobs' },
+            { name: 'LinkedIn Jobs', url: 'https://linkedin.com/jobs', desc: 'Global + India + Korea + SE Asia' },
+            { name: 'Wellfound (AngelList)', url: 'https://wellfound.com', desc: 'Global startups, early-stage creative roles' },
+            { name: 'Naukri.com', url: 'https://www.naukri.com', desc: 'India\'s largest job board' },
+            { name: 'Cutshort', url: 'https://cutshort.io', desc: 'India tech/startup, referral-based' },
+            { name: 'Instahyre', url: 'https://instahyre.com', desc: 'India curated startup roles' },
+            { name: 'Wanted', url: 'https://www.wanted.co.kr', desc: 'Korea tech/creative roles' },
+            { name: 'KOWORK', url: 'https://kowork.ai', desc: 'K-beauty/fashion listings' },
+            { name: 'Glassdoor', url: 'https://glassdoor.com', desc: 'Company reviews + salary data' },
+            { name: 'Creativepool', url: 'https://creativepool.com', desc: 'UK/Europe/Global creative industry' },
+            { name: 'The Dots', url: 'https://the-dots.com', desc: 'UK/Europe/Global creative network' },
+            { name: 'Behance Jobs', url: 'https://behance.net/jobs', desc: 'Global portfolio-first creative roles' },
           ].map((board, i) => (
             <a key={i} href={board.url} target="_blank" rel="noopener noreferrer" className="link-card">
               <strong>{board.name}</strong>
@@ -119,6 +125,18 @@ const Resources = () => {
           </button>
           <button className="btn secondary" onClick={() => copyText(K_BEAUTY_BRANDS.join(', '), 'K-beauty brands')}>
             📋 All K-Beauty Brands
+          </button>
+          <button className="btn secondary" onClick={() => copyText(INDIA_BEAUTY_BRANDS.join(', '), 'India beauty brands')}>
+            📋 All India Beauty Brands
+          </button>
+          <button className="btn secondary" onClick={() => copyText(INDIA_SPORTS_BRANDS.join(', '), 'India sports brands')}>
+            📋 All India Sports Brands
+          </button>
+          <button className="btn secondary" onClick={() => copyText(GLOBAL_MOTORSPORTS_BRANDS.join(', '), 'Global motorsports brands')}>
+            📋 All Motorsports Brands
+          </button>
+          <button className="btn secondary" onClick={() => copyText(GLOBAL_SAAS_CREATIVE_BRANDS.join(', '), 'SaaS creative brands')}>
+            📋 All SaaS/Creative Brands
           </button>
           <button className="btn secondary" onClick={() => copyText(
             LEARNING_THEORIES.map(t => t.title).join('\n'), 'Theories'

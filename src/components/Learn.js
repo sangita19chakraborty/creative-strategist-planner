@@ -145,6 +145,72 @@ const Learn = () => {
           <li><strong>Thinking, Fast and Slow</strong> (Daniel Kahneman) — Cognitive biases</li>
         </ul>
       </div>
+
+      <div className="section-card">
+        <h3>🌍 Cultural Insights by Market</h3>
+        <p className="note">Essential context for adapting creative across markets — use these in your briefs and hooks</p>
+
+        <div className="cultural-insights">
+          <div className="culture-card">
+            <h4>🇮🇳 India Market Nuances</h4>
+            <ul>
+              <li><strong>Price sensitivity:</strong> "Value for money" > "Premium" — show price anchor early</li>
+              <li><strong>Climate framing:</strong> Humidity, pollution, heat, monsoon — not "seasons" but "conditions"</li>
+              <li><strong>Ingredient literacy:</strong> Rising — % claims, clinical studies, "dermatologist tested" matter</li>
+              <li><strong>Trust signals:</strong> Nykaa/Flipkart badges, COD availability, "Made in Korea/India" origin</li>
+              <li><strong>Language:</strong> Hinglish dominates digital — pure Hindi feels formal, pure English feels distant</li>
+              <li><strong>Festivals = sales peaks:</strong> Diwali, Holi, Eid, Raksha Bandhan, regional (Onam, Pongal, Bihu)</li>
+              <li><strong>Quick commerce:</strong> Blinkit/Zepto/Instamart — "10-min delivery" changes purchase urgency</li>
+              <li><strong>Skin concerns:</strong> Pigmentation > anti-aging, oil control > hydration, "glass skin" = aspirational</li>
+            </ul>
+          </div>
+
+          <div className="culture-card">
+            <h4>🇰🇷 Korea → India Adaptation</h4>
+            <ul>
+              <li><strong>Don't translate — transpose:</strong> Korean "glass skin" → Indian "radiant despite humidity"</li>
+              <li><strong>Routine length:</strong> 10-step → 3-step "essentials" (cleanse, treat, protect)</li>
+              <li><strong>Texture preference:</strong> Heavy creams fail — gels, essences, light emulsions win</li>
+              <li><strong>Sun care:</strong> SPF 50+ PA++++ non-negotiable — indoor + outdoor messaging</li>
+              <li><strong>Influencer tier:</strong> Micro (10-50k) > macro for trust; dermatologist collabs = gold standard</li>
+              <li><strong>Regulatory:</strong> CDSCO approval, ingredient restrictions (hydroquinone, etc.)</li>
+            </ul>
+          </div>
+
+          <div className="culture-card">
+            <h4>🏏 India Sports/Performance Culture</h4>
+            <ul>
+              <li><strong>Cricket = religion:</strong> IPL window (Mar-May) = peak ad spend, cricket metaphors work</li>
+              <li><strong>Running boom:</strong> Marathon finishers up 300% since 2019 — community > solo</li>
+              <li><strong>Gym culture:</strong> "Gains" aesthetic + functional fitness hybrid</li>
+              <li><strong>Vernacular hooks:</strong> "Dum laga ke" (give it your all), "Chalaang lagao" (take the leap)</li>
+              <li><strong>Price anchor:</strong> Imported = premium but "Indian engineered for Indian conditions" wins</li>
+            </ul>
+          </div>
+
+          <div className="culture-card">
+            <h4>🏎️ Global Motorsports Audience</h4>
+            <ul>
+              <li><strong>Engineering porn:</strong> Specs, tolerances, telemetry, CFD — show the data</li>
+              <li><strong>Drive to Survive effect:</strong> New fans = personality-driven, behind-access hungry</li>
+              <li><strong>Sim racing bridge:</strong> iRacing/Assetto Corsa → real track — hybrid audience</li>
+              <li><strong>Collectibles:</strong> Die-cast, team merch, limited drops — scarcity drives action</li>
+              <li><strong>Technical credibility:</strong> "Developed with F1 tech" > "Inspired by F1"</li>
+            </ul>
+          </div>
+
+          <div className="culture-card">
+            <h4>🚀 SaaS/Dev Tools (Global Remote)</h4>
+            <ul>
+              <li><strong>Developer-first:</strong> Show code, not marketing copy — "Here's the API response"</li>
+              <li><strong>Time-to-value:</strong> "Hello world in 3 minutes" beats feature lists</li>
+              <li><strong>Community proof:</strong> GitHub stars, Discord activity, PR merge rate</li>
+              <li><strong>Pricing transparency:</strong> Public pricing, generous free tier, no "contact sales"</li>
+              <li><strong>Integration-first:</strong> "Works with your stack" — show Vercel, GitHub, Slack logos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </div>
   );
 };

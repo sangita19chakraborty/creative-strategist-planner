@@ -1266,6 +1266,234 @@ html, body, #root {
   margin-top: 16px;
 }
 
+/* Projects - Detailed Case Studies */
+.case-studies-preview,
+.briefs-preview,
+.test-plan-preview,
+.case-study-structure-preview {
+  margin: 16px 0;
+  padding: 16px;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.case-studies-preview h4,
+.briefs-preview h4,
+.test-plan-preview h4,
+.case-study-structure-preview h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.case-study-item,
+.brief-item {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.case-study-item:last-child,
+.brief-item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.case-study-item strong,
+.brief-item strong {
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.cs-brands,
+.cs-angle,
+.cs-sources,
+.brief-scenario,
+.brief-goal,
+.brief-audience,
+.brief-insight,
+.brief-deliverables {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.cs-sources,
+.brief-deliverables {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.brief-angles ul,
+.brief-hooks ul {
+  margin-left: 20px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.brief-angles li,
+.brief-hooks li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.test-plan-preview p {
+  margin-bottom: 12px;
+  color: var(--text-secondary);
+}
+
+.test-plan-preview strong {
+  color: var(--text-primary);
+}
+
+.test-plan-preview ul {
+  margin-left: 20px;
+  margin-bottom: 12px;
+}
+
+.test-plan-preview li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.case-study-structure-preview ol {
+  margin-left: 20px;
+  margin-bottom: 16px;
+}
+
+.case-study-structure-preview li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.case-study-structure-preview ul {
+  margin-left: 20px;
+  margin-top: 8px;
+}
+
+.case-study-structure-preview li strong {
+  color: var(--text-primary);
+}
+
+.extra-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.extra-project {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.extra-project h4 {
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.extra-project ul {
+  list-style: none;
+}
+
+.extra-project li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  padding-left: 16px;
+  position: relative;
+}
+
+.extra-project li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.extra-project strong {
+  color: var(--text-primary);
+}
+
+.tool-stacks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.tool-stack {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.tool-stack h4 {
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.tool-stack p {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.tool-stack strong {
+  color: var(--text-primary);
+}
+
+.cultural-insights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.culture-card {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.culture-card h4 {
+  color: var(--accent);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.culture-card ul {
+  list-style: none;
+}
+
+.culture-card li {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.culture-card strong {
+  color: var(--text-primary);
+}
+
 /* Toast */
 .toast {
   position: fixed;

@@ -244,43 +244,145 @@ export const TOOLS = [
 export const PROJECTS = [
   {
     id: 1,
-    title: "Project 1: Swipe File & Ad Analysis",
+    title: "Project 1: Swipe File & Cross-Industry Ad Analysis",
     phase: "Phase 1 (Week 3)",
-    description: "Build a swipe file of 60 tagged ads with analysis. Publish findings.",
-    deliverable: "Google Sheet with 60 ads tagged + 1-page analysis",
+    description: "Build a swipe file of 60+ tagged ads across 3 industries. Analyze patterns, frameworks, and cultural nuances.",
+    deliverable: "Google Sheet with 60+ ads tagged + 3-page comparative analysis (Beauty, Sports, Tech)",
     template: "test_log_columns",
     completed: false,
-    week: 3
+    week: 3,
+    caseStudies: [
+      {
+        industry: "K-Beauty → India Market Entry",
+        brands: ["COSRX India", "Innisfree India", "Laneige India", "Anua India"],
+        angle: "How Korean brands adapt messaging for Indian skin concerns (humidity, pollution, price sensitivity)",
+        researchSources: ["Meta Ad Library (filter by India)", "TikTok Creative Center India", "Nykaa/Instagram comments", "Reddit r/IndianSkincareAddicts"]
+      },
+      {
+        industry: "Indian Sports Performance",
+        brands: ["Nike India", "Adidas India", "Puma India", "Decathlon India", "SVR (homegrown)"],
+        angle: "Cricket + running + gym culture fusion; vernacular hooks (Hindi/Tamil/Telugu)",
+        researchSources: ["Meta Ad Library", "YouTube Ads Leaderboard India", "Hotstar/IPL ad breaks", "Athlete Instagram"]
+      },
+      {
+        industry: "Global Motorsports/Lifestyle",
+        brands: ["Red Bull", "Monster Energy", "Alpine F1", "McLaren", "Pirelli", "Tag Heuer"],
+        angle: "High-adrenaline → lifestyle transfer; engineering credibility meets streetwear",
+        researchSources: ["F1/ MotoGP official sponsors", "Drive to Survive effect analysis", "Red Bull Media House case studies", "WEC/IMSA content"]
+      }
+    ]
   },
   {
     id: 2,
-    title: "Project 2: Three Briefs & Storyboards",
+    title: "Project 2: Three Full Creative Briefs + Storyboards",
     phase: "Phase 2 (Week 6)",
-    description: "Write 3 creative briefs for a K-beauty brand, get feedback, draw storyboards.",
-    deliverable: "3 briefs + 3 storyboards + feedback notes",
+    description: "Write 3 complete creative briefs with storyboards for 3 different market-entry scenarios. Get feedback from 2 practitioners.",
+    deliverable: "3 briefs (using template) + 3 storyboards (Figma/Canva) + feedback log + 1-pager per brief",
     template: "brief_template",
     completed: false,
-    week: 6
+    week: 6,
+    briefs: [
+      {
+        title: "Brief A: K-Beauty Brand Entering India (Tier 1)",
+        scenario: "Korean serum brand (e.g., COSRX/Anua) launching on Nykaa + Quick Commerce (Blinkit/Zepto)",
+        goal: "Drive first-purchase at ₹1,200-1,800 price point; target 3% CTR, ₹150 CAC",
+        audience: "Urban women 22-30, skincare-aware (Solution Aware), Instagram/TikTok native, price-conscious but quality-seeking",
+        insight: "\"Korean = clinical efficacy\" but \"Indian skin = unique needs (humidity, pollution, melanin)\"",
+        angles: [
+          "Angle 1: Science meets local reality — 'Clinically proven in Seoul, tested in Mumbai humidity'",
+          "Angle 2: Routine minimalism — 'Your 10-step routine distilled to 3 steps that survive Delhi AQI'",
+          "Angle 3: Ingredient transparency — 'Centella % they hide, we highlight. Compare labels.'"
+        ],
+        hooks: [
+          "Hook 1 (Visual): Split screen — Seoul lab vs. Mumbai street. Text: 'Same formula. Different reality.'",
+          "Hook 2 (Visual): Drop test — serum on skin, zoom to absorption. Text: 'Absorbs before your AC kicks in.'",
+          "Hook 3 (Visual): Price reveal — Nykaa MRP ₹2,499 → Launch ₹1,499. Text: 'Direct from Seoul. No middleman markup.'"
+        ],
+        deliverables: ["Brief doc", "6-frame storyboard per angle (18 frames)", "CapCut rough cuts for 2 hooks"]
+      },
+      {
+        title: "Brief B: Indian Sports Brand — Running Community Launch",
+        scenario: "Homegrown brand (e.g., SVR/Alcis) launching carbon-plate marathon shoe ₹12,999 vs Nike ₹24,999",
+        goal: "Pre-sell 500 pairs in 30 days; build waitlist 2,000+; position as 'Indian-engineered for Indian runners'",
+        audience: "Marathon trainers 25-40, Strava-active, value-conscious, nationalist pride + performance",
+        insight: "\"Imported shoes = overpriced, not tested on Indian roads/heat. We run here, we build here.\"",
+        angles: [
+          "Angle 1: Road-tested — 'Delhi potholes to Mumbai humidity. 5,000km on Indian roads before launch.'",
+          "Angle 2: Community-first — 'Designed with 50 Indian pacers. Not a lab. A WhatsApp group.'",
+          "Angle 3: Value disruption — 'Carbon plate + PEBA foam at 50% the price. No athlete tax.'"
+        ],
+        hooks: [
+          "Hook 1: Pothole montage → shoe intact. Text: 'Survived Delhi. Will survive your marathon.'",
+          "Hook 2: WhatsApp screenshot — pacer feedback. Text: '50 runners. 0 complaints. 1 shoe.'",
+          "Hook 3: Side-by-side lab test — foam compression. Text: 'Same PEBA. Half the price.'"
+        ],
+        deliverables: ["Brief doc", "6-frame storyboard per angle", "UGC brief for 10 micro-influencers"]
+      },
+      {
+        title: "Brief C: Global Motorsports → Lifestyle Crossover",
+        scenario: "F1 team merchandise (e.g., Alpine/McLaren) or energy drink (Red Bull) targeting Indian Gen-Z",
+        goal: "Build brand affinity beyond race weekends; drive merch sales + app installs during off-season",
+        audience: "Tech/engineering students 18-25, gaming (F1 23/Assetto Corsa), Instagram Reels/TikTok, aspirational",
+        insight: "\"F1 = peak engineering porn. Indian youth love specs, data, speed. But they watch, don't wear.\"",
+        angles: [
+          "Angle 1: Engineering flex — '1,000hp. 1.8s pit stop. 0.001mm tolerance. Wear the spec sheet.'",
+          "Angle 2: Data obsession — 'Telemetry > opinion. Your fitbit tracks heart rate. F1 tracks 300 sensors/lap.'",
+          "Angle 3: Off-track identity — 'Race Sunday. Hoodie Monday. The paddock doesn't clock out.'"
+        ],
+        hooks: [
+          "Hook 1: CFD simulation visual — airflow over wing. Text: 'This air pays my rent.'",
+          "Hook 2: Pit stop POV — 1.8s tire change. Text: 'Your morning routine takes 20min. Theirs: 1.8s.'",
+          "Hook 3: Driver radio — 'Box, box.' Cut to: unboxing merch. Text: 'Only command that matters.'"
+        ],
+        deliverables: ["Brief doc", "6-frame storyboard per angle", "Static ad pack (3 formats)"]
+      }
+    ]
   },
   {
     id: 3,
-    title: "Project 3: Test Execution & Write-up",
+    title: "Project 3: Test Execution — Launch Mini-Campaigns",
     phase: "Phase 3 (Week 9)",
-    description: "Shoot 6 videos, post and log tests, write up results.",
-    deliverable: "6 videos posted + test log + 1-page results write-up",
+    description: "Produce and test 6-9 video variations across the 3 briefs. Log every test. Write up learnings.",
+    deliverable: "6-9 videos posted (Reels/TikTok/Shorts) + test log (Google Sheets) + 2-page results deck",
     template: "test_log_columns",
     completed: false,
-    week: 9
+    week: 9,
+    testPlan: {
+      structure: "2 hooks × 3 angles × 1 brief = 6 tests minimum per brief. Start with 1 brief (K-Beauty India) for speed.",
+      production: [
+        "Use CapCut/InShot — keep production <2hrs per video",
+        "UGC style: phone footage, native captions, trending audio",
+        "First 3 seconds = hook. Next 7s = proof. Last 3s = CTA.",
+        "Formats: 9:16 (Reels/TikTok), 1:1 (Feed), 16:9 (YouTube Shorts)"
+      ],
+      logging: "Use TEST_LOG_COLUMNS template. Track: hook_rate (3s), hold_rate (50%), saves, shares, clicks, CAC if paid boost",
+      budget: "₹0 organic first. If hook_rate >30%, boost ₹500/test for 3 days. Measure CAC, not views.",
+      analysis: "Week 9 deliverable: Which angle won? Which hook? Why? What changes for Week 10?"
+    }
   },
   {
     id: 4,
-    title: "Project 4: Specialized Portfolio Piece",
+    title: "Project 4: Portfolio Case Study Deep-Dive (2 Case Studies)",
     phase: "Phase 4 (Week 11)",
-    description: "Research & personas for motorsport or K-beauty. Hooks in English + Hindi. Publish portfolio page.",
-    deliverable: "Research doc + personas + bilingual hooks + live portfolio page",
+    description: "Polish your 2 strongest briefs into portfolio-ready case studies. Build live portfolio page (Notion/Framer/Carrd).",
+    deliverable: "2 full case studies (5-page each) + live portfolio URL + bilingual hooks (EN/HI for India projects)",
     template: "brief_template",
     completed: false,
-    week: 11
+    week: 11,
+    caseStudyStructure: [
+      "1. Context & Goal (1 slide): Brand, market, objective, metric, budget",
+      "2. Audience & Awareness Stage (1 slide): Persona, JTBD, Schwartz stage, proof",
+      "3. Insight & Angle (1 slide): Core tension, 3 angles, why these 3",
+      "4. Hooks & Scripts (2 slides): 3 hooks with first-frame visuals, full script + storyboard",
+      "5. Test Plan & Results (2 slides): Variable tested, metrics, learnings, next iteration",
+      "6. Reflection (1 slide): What you'd do differently, what surprised you"
+    ],
+    portfolioSites: [
+      { name: "Framer", url: "https://framer.com", note: "Free tier, beautiful templates, custom domain" },
+      { name: "Notion + Super.so", url: "https://super.so", note: "Write in Notion, publish as site, $16/mo" },
+      { name: "Carrd", url: "https://carrd.co", note: "Free, one-page, custom domain $19/yr" },
+      { name: "Wix/WordPress", url: "https://wix.com", note: "More control, steeper learning curve" }
+    ]
   }
 ];
 
@@ -449,7 +551,7 @@ export const WEEKLY_PLAN = [
 
 export const APPLY_GUIDE = {
   portfolio: {
-    headline: "Creative strategist | short-form video and K-beauty | multilingual",
+    headline: "Creative strategist | short-form video | K-beauty & sports | India/Global | multilingual",
     caseStudyOrder: [
       "Goal & metric",
       "Audience & awareness stage",
@@ -461,21 +563,27 @@ export const APPLY_GUIDE = {
     ]
   },
   applicationChecklist: [
-    { item: 'Headline: "Creative strategist | short-form video and K-beauty | multilingual"', done: false },
+    { item: 'Headline: "Creative strategist | short-form video | K-beauty & sports | India/Global | multilingual"', done: false },
     { item: "Portfolio link at top of résumé and LinkedIn", done: false },
     { item: "Résumé bullets: action, work, result with provable numbers", done: false },
     { item: "Short teardown for each priority company: 3 observations + 2 ad ideas", done: false },
-    { item: "Search in English and Korean on LinkedIn, Wanted, KOWORK", done: false },
-    { item: "Check Korean level and visa requirements first", done: false },
+    { item: "Search in English, Hindi, Korean on LinkedIn, Wanted, KOWORK, Naukri, Wellfound", done: false },
+    { item: "Check visa requirements for Korea/Global roles; India roles - notice period", done: false },
     { item: "Track: company, role, date sent, follow-up, reply", done: false }
   ],
-  outreachMessage: "Hi [name], I make short-form video about Seoul and have worked with K-beauty brands as a creator. I studied [brand]'s recent ads and drafted two test ideas: [link]. May I ask what your team looks for in a junior creative strategist?",
+  outreachMessage: "Hi [name], I make short-form video about [Seoul/Indian sports/beauty] and have worked with [K-beauty/sports] brands as a creator/strategist. I studied [brand]'s recent ads and drafted two test ideas: [link]. May I ask what your team looks for in a junior creative strategist?",
   jobBoards: [
-    { name: "LinkedIn", url: "https://linkedin.com/jobs", regions: ["Global", "Korea"] },
-    { name: "Wanted", url: "https://www.wanted.co.kr", regions: ["Korea"] },
-    { name: "KOWORK", url: "https://kowork.ai", regions: ["Korea"], note: "Shows sample K-beauty listings" },
-    { name: "Wellfound (AngelList)", url: "https://wellfound.com", regions: ["Global", "Startups"] },
-    { name: "Glassdoor", url: "https://glassdoor.com", regions: ["Global"] }
+    { name: "LinkedIn Jobs", url: "https://linkedin.com/jobs", regions: ["Global", "India", "Korea", "SE Asia"] },
+    { name: "Wellfound (AngelList)", url: "https://wellfound.com", regions: ["Global", "Startups"], note: "Best for early-stage creative roles" },
+    { name: "Naukri.com", url: "https://www.naukri.com", regions: ["India"], note: "India's largest job board" },
+    { name: "Cutshort", url: "https://cutshort.io", regions: ["India"], note: "Tech/startup focused, referral-based" },
+    { name: "Instahyre", url: "https://instahyre.com", regions: ["India"], note: "Curated startup roles" },
+    { name: "Wanted", url: "https://www.wanted.co.kr", regions: ["Korea"], note: "Korea tech/creative roles" },
+    { name: "KOWORK", url: "https://kowork.ai", regions: ["Korea"], note: "K-beauty/fashion listings" },
+    { name: "Glassdoor", url: "https://glassdoor.com", regions: ["Global"], note: "Company reviews + salary data" },
+    { name: "Creativepool", url: "https://creativepool.com", regions: ["UK", "Europe", "Global"], note: "Creative industry specific" },
+    { name: "The Dots", url: "https://the-dots.com", regions: ["UK", "Europe", "Global"], note: "Creative network + jobs" },
+    { name: "Behance Jobs", url: "https://behance.net/jobs", regions: ["Global"], note: "Portfolio-first creative roles" }
   ],
   interviewQuestions: [
     { question: "Walk us through an ad you like", include: "Audience, awareness stage, hook, angle, proof, test idea" },
@@ -484,11 +592,14 @@ export const APPLY_GUIDE = {
     { question: "How do you brief a creator?", include: "One message, required proof, freedom of delivery, examples" },
     { question: "How do you use AI?", include: "Faster research and drafts, checked by you" },
     { question: "Why you?", include: "Content practice, market entry work, languages, with examples" },
-    { question: "Take-home task approach", include: "State assumptions, give 3 different angles, end with a test plan" }
+    { question: "Take-home task approach", include: "State assumptions, give 3 different angles, end with a test plan" },
+    { question: "How would you adapt a Korean beauty ad for India?", include: "Climate/humidity framing, price sensitivity, ingredient education, local creator UGC" },
+    { question: "How do you approach a sports performance brand?", include: "Athlete credibility, data/specs, community proof, vernacular hooks" }
   ]
 };
 
 export const JOB_SEARCH_KEYWORDS = [
+  // Core roles
   "junior creative strategist",
   "paid social creative strategist",
   "performance creative",
@@ -498,11 +609,54 @@ export const JOB_SEARCH_KEYWORDS = [
   "TikTok creative strategist",
   "Meta creative strategist",
   "performance marketing creative",
-  "creative analyst"
+  "creative analyst",
+  // India-specific
+  "creative strategist India",
+  "paid social strategist India",
+  "performance marketing creative India",
+  "growth creative India",
+  "social media creative strategist India",
+  "brand creative strategist India",
+  // Sports/Performance
+  "sports creative strategist",
+  "performance sports marketing",
+  "athletic brand creative strategist",
+  "fitness creative strategist",
+  "motorsports marketing creative",
+  // Global/Remote
+  "remote creative strategist",
+  "creative strategist remote",
+  "paid social remote",
+  "performance creative remote"
 ];
 
 export const K_BEAUTY_BRANDS = [
   "Yepoda", "COSRX", "Innisfree", "Laneige", "Etude House", "Missha",
   "Sulwhasoo", "Amorepacific", "Dr. Jart+", "Klairs", "Purito", "Benton",
   "Some By Mi", "Beauty of Joseon", "Round Lab", "Anua", "Numbuzin"
+];
+
+export const INDIA_BEAUTY_BRANDS = [
+  "Nykaa", "Mamaearth", "Plum", "WOW Skin Science", "Minimalist", "The Derma Co",
+  "Dot & Key", "Pilgrim", "Foxtale", "Deconstruct", "Suganda", "Aminu",
+  "Kama Ayurveda", "Forest Essentials", "Just Herbs", "Vilvah", "Juicy Chemistry"
+];
+
+export const INDIA_SPORTS_BRANDS = [
+  "SVR (Seven Volts Running)", "Alcis Sports", "Nivia", "Cosco", "Vector X",
+  "Nike India", "Adidas India", "Puma India", "Under Armour India",
+  "Decathlon India", "Fitpage", "Runna", "Strava", "GOQii", "HealthifyMe"
+];
+
+export const GLOBAL_MOTORSPORTS_BRANDS = [
+  "Red Bull Racing", "Red Bull Media House", "Monster Energy", "Alpine F1 Team",
+  "McLaren Racing", "McLaren Applied", "Ferrari", "Mercedes-AMG Petronas",
+  "Pirelli", "Brembo", "Tag Heuer", "Richard Mille", "Bell Helmets",
+  "Alpinestars", "Dainese", "Sparco", "OMP Racing", "Stand 21"
+];
+
+export const GLOBAL_SAAS_CREATIVE_BRANDS = [
+  "Vercel", "Linear", "PostHog", "Supabase", "Railway", "Render",
+  "Notion", "Figma", "Framer", "Webflow", "Patreon", "Kajabi",
+  "ConvertKit", "Beehiiv", "Substack", "Ghost", "Loom", "Arc Browser"
 ];

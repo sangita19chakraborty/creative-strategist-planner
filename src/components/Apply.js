@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { APPLY_GUIDE, JOB_SEARCH_KEYWORDS, K_BEAUTY_BRANDS } from '../data/plannerData';
+import { APPLY_GUIDE, JOB_SEARCH_KEYWORDS, K_BEAUTY_BRANDS, INDIA_BEAUTY_BRANDS, INDIA_SPORTS_BRANDS, GLOBAL_MOTORSPORTS_BRANDS, GLOBAL_SAAS_CREATIVE_BRANDS } from '../data/plannerData';
 
 const STORAGE_KEY = 'creative-strategist-apply';
 
@@ -133,6 +133,58 @@ const Apply = () => {
         <p>Research these companies — check their Meta Ad Library and TikTok Creative Center first</p>
         <div className="brand-tags">
           {K_BEAUTY_BRANDS.map((brand, i) => (
+            <span key={i} className="brand-tag" onClick={() => copyToClipboard(brand, `Copied: ${brand}`)}>
+              {brand}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* India Beauty Brands */}
+      <div className="section-card">
+        <h3>🇮🇳 Indian Beauty & Wellness Brands</h3>
+        <p>D2C brands scaling on Meta/Google — check their ad libraries for creative patterns</p>
+        <div className="brand-tags">
+          {INDIA_BEAUTY_BRANDS.map((brand, i) => (
+            <span key={i} className="brand-tag" onClick={() => copyToClipboard(brand, `Copied: ${brand}`)}>
+              {brand}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* India Sports Brands */}
+      <div className="section-card">
+        <h3>🏃 Indian Sports & Performance Brands</h3>
+        <p>Homegrown + global India teams — look for creative strategist, growth, performance roles</p>
+        <div className="brand-tags">
+          {INDIA_SPORTS_BRANDS.map((brand, i) => (
+            <span key={i} className="brand-tag" onClick={() => copyToClipboard(brand, `Copied: ${brand}`)}>
+              {brand}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* Global Motorsports Brands */}
+      <div className="section-card">
+        <h3>🏎️ Global Motorsports & Performance Brands</h3>
+        <p>F1 teams, energy drinks, component brands — engineering-led creative, global remote roles</p>
+        <div className="brand-tags">
+          {GLOBAL_MOTORSPORTS_BRANDS.map((brand, i) => (
+            <span key={i} className="brand-tag" onClick={() => copyToClipboard(brand, `Copied: ${brand}`)}>
+              {brand}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* Global SaaS/Creative Tool Brands */}
+      <div className="section-card">
+        <h3>🚀 Global SaaS & Creative Tool Companies</h3>
+        <p>Dev tools, creator economy, productivity — developer/creator-first creative, often remote</p>
+        <div className="brand-tags">
+          {GLOBAL_SAAS_CREATIVE_BRANDS.map((brand, i) => (
             <span key={i} className="brand-tag" onClick={() => copyToClipboard(brand, `Copied: ${brand}`)}>
               {brand}
             </span>
