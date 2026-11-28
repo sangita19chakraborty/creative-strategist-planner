@@ -1,23 +1,41 @@
-import logo from './logo.svg';
+import React, { useState } from 'react';
+import Sidebar from './components/Sidebar';
+import Overview from './components/Overview';
+import Role from './components/Role';
+import SkillsMap from './components/SkillsMap';
+import Learn from './components/Learn';
+import Courses from './components/Courses';
+import Projects from './components/Projects';
+import Planner from './components/Planner';
+import Apply from './components/Apply';
+import Tools from './components/Tools';
+import Resources from './components/Resources';
 import './App.css';
 
+const tabComponents = {
+  overview: Overview,
+  role: Role,
+  skills: SkillsMap,
+  learn: Learn,
+  courses: Courses,
+  projects: Projects,
+  planner: Planner,
+  apply: Apply,
+  tools: Tools,
+  resources: Resources,
+};
+
 function App() {
+  const [activeTab, setActiveTab] = useState('overview');
+
+  const ActiveComponent = tabComponents[activeTab];
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <Sidebar activeTab={activeTab} onTabChange={setActiveTab} />
+      <main className="main-content">
+        <ActiveComponent />
+      </main>
     </div>
   );
 }
